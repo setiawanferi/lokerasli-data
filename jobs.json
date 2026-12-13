@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-13T15:20:01.663044+00:00",
-  "count": 4,
+  "updated_at": "2026-12-13T15:25:01.918481+00:00",
+  "count": 5,
   "jobs": [
+    {
+      "apply_url": "https://hc.modernland.co.id/karir/module/display/form576/",
+      "company": "PT Modernland Realty Tbk",
+      "deadline": "2027-01-29",
+      "description": "Job Requirement :\r\n\r\n    1. Wanita (Maks. 25 Tahun)\r\n    2. Minimal SMA / Setara\r\n    3. Tertarik Bidang Perhotelan\r\n    4. Berpenampilan Menarik & Proporsional\r\n    5. Mampu berkomunikasi dengan baik\r\n\r\nJob Description :\r\n\r\n        Melayani pengunjung.\r\n        Mempersiapkan service equipment.\r\n        Melaksanakan table set-up dan clear up.\r\n        Mengambil pesanan pengunjung.\r\n        Menyajikan pesanan kepada pengunjung.",
+      "employment_type": "Full-time",
+      "id": 5,
+      "location": "Tangerang",
+      "title": "Waitress"
+    },
     {
       "apply_url": "https://hc.modernland.co.id/karir/module/display/form787/",
       "company": "PT Modernland Realty Tbk",
@@ -10,7 +20,7 @@
       "employment_type": "Full-time",
       "id": 4,
       "location": "Tangerang",
-      "title": "Modern Golf & Country Club - Kitchen Officer"
+      "title": "Kitchen Officer"
     },
     {
       "apply_url": "https://hc.modernland.co.id/karir/module/display/form885/",
