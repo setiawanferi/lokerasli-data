@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-15T08:30:01.794112+00:00",
-  "count": 7,
+  "updated_at": "2026-12-15T08:35:01.745287+00:00",
+  "count": 8,
   "jobs": [
+    {
+      "apply_url": "https://karir.enseval.com/index?token=2KnkGwjXTjRRenyIxTrEp7qkg31aul5nSIy-d6dv1EbWRJHteAyK3SdR0UH0HF70YQBIkVGBGPrTkTy9BKd1EnumzoOOLhyYOt1yX7A57AlLQBbUbvXNcfupMNo7Clqq-kWkfEcpzKY0KCipKPIr-g",
+      "company": "PT Enseval Putera Megatrading Tbk",
+      "deadline": "2027-12-31",
+      "description": "Pendidikan minimal S1 Akuntansi\r\nMemiliki pengalaman kerja minimal 1–2 tahun di bidang yang sama\r\nMemiliki sertifikat Brevet A & B yang masih berlaku\r\nBersedia ditempatkan di seluruh cabang Enseval di Indonesia\r\nMampu mengoperasikan Microsoft Office, terutama Microsoft Excel (seperti penggunaan rumus dan pivot table)\r\nTeliti, terorganisir dengan baik, dan mampu mengelola tugas secara efisien dalam lingkungan kerja yang dinamis",
+      "employment_type": "Full-time",
+      "id": 8,
+      "location": "Jakarta",
+      "title": "Finance Staff"
+    },
     {
       "apply_url": "https://id.jobstreet.com/id/Aroma-Prima-Livindo-jobs?source=RECENT&jobId=86841307&type=standard",
       "company": "PT Aroma Prima Livindo",
