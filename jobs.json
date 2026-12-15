@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-15T12:50:07.649094+00:00",
-  "count": 12,
+  "updated_at": "2026-12-15T12:55:07.511439+00:00",
+  "count": 13,
   "jobs": [
+    {
+      "apply_url": "https://career.indofood.com/vacancy_detail.aspx?id=15971",
+      "company": "PT INDOFOOD SUKSES MAKMUR Tbk",
+      "deadline": "2027-02-12",
+      "description": "Persyaratan Pekerjaan\r\n\r\n    Laki-laki/Perempuan\r\n    Lulusan S1 Accounting\r\n    Dapat mengoperasikan MS.Office, SAP, Taxes\r\n    Memiliki pengalaman lebih dipertimbangkan\r\n\r\nDeskripsi Pekerjaan\r\n\r\nMelakukan proses account payable",
+      "employment_type": "Full-time",
+      "id": 13,
+      "location": "Jakarta Utara",
+      "title": "Accounting Staff"
+    },
     {
       "apply_url": "https://career.indofood.com/vacancy_detail.aspx?id=15972",
       "company": "PT INDOFOOD SUKSES MAKMUR Tbk",
